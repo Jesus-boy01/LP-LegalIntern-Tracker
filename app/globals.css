@@ -1,26 +1,139 @@
 @import "tailwindcss";
 
+/* Custom CSS Variables for your design system */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Colors */
+  --color-primary: 37 99 235;    /* #2563eb */
+  --color-primary-dark: 29 78 216; /* #1d4ed8 */
+  --color-secondary: 100 116 139; /* #64748b */
+  --color-success: 5 150 105;     /* #059669 */
+  --color-warning: 217 119 6;     /* #d97706 */
+  --color-error: 220 38 38;       /* #dc2626 */
+  --color-background: 249 250 251; /* #f9fafb */
+  
+  /* Spacing and other design tokens */
+  --radius: 0.5rem;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Base styles */
+html {
+  font-feature-settings: "rlig" 1, "calt" 1;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
+  background-color: rgb(var(--color-background));
+  color: rgb(17 24 39); /* gray-900 */
+}
+
+/* Custom component classes using CSS variables */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  transition: all 0.2s;
+  cursor: pointer;
+  
+  &:focus-visible {
+    outline: 2px solid rgb(var(--color-primary));
+    outline-offset: 2px;
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+.btn-primary {
+  background-color: rgb(var(--color-primary));
+  color: white;
+  
+  &:hover {
+    background-color: rgb(var(--color-primary-dark));
+  }
+}
+
+.btn-secondary {
+  background-color: rgb(229 231 235); /* gray-200 */
+  color: rgb(17 24 39); /* gray-900 */
+  
+  &:hover {
+    background-color: rgb(209 213 219); /* gray-300 */
+  }
+}
+
+.btn-outline {
+  border-color: rgb(209 213 219); /* gray-300 */
+  background-color: transparent;
+  color: rgb(17 24 39); /* gray-900 */
+  
+  &:hover {
+    background-color: rgb(249 250 251); /* gray-50 */
+  }
+}
+
+/* Card component styles */
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(229 231 235); /* gray-200 */
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.card-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgb(229 231 235); /* gray-200 */
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+/* Utility classes */
+.text-balance {
+  text-wrap: balance;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, rgb(var(--color-primary)), rgb(147 51 234));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Status colors for badges */
+.badge-success {
+  background-color: rgb(220 252 231); /* green-100 */
+  color: rgb(22 101 52); /* green-800 */
+  border-color: rgb(187 247 208); /* green-200 */
+}
+
+.badge-warning {
+  background-color: rgb(254 249 195); /* yellow-100 */
+  color: rgb(133 77 14); /* yellow-800 */
+  border-color: rgb(254 240 138); /* yellow-200 */
+}
+
+.badge-error {
+  background-color: rgb(254 226 226); /* red-100 */
+  color: rgb(153 27 27); /* red-800 */
+  border-color: rgb(254 202 202); /* red-200 */
+}
+
+.badge-default {
+  background-color: rgb(219 234 254); /* blue-100 */
+  color: rgb(30 64 175); /* blue-800 */
+  border-color: rgb(191 219 254); /* blue-200 */
+}
+
+.badge-secondary {
+  background-color: rgb(243 244 246); /* gray-100 */
+  color: rgb(17 24 39); /* gray-900 */
+  border-color: rgb(229 231 235); /* gray-200 */
 }
