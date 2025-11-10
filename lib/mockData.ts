@@ -23,7 +23,7 @@ export const mockUsers: User[] = [
     lastName: 'Smith',
     role: 'mentor',
     avatarUrl: '/avatars/mentor1.jpg',
-    createdAt: new Date('2024-01-15'),
+    createdAt: new Date('2025-01-15'),
   },
   {
     id: '2',
@@ -32,7 +32,7 @@ export const mockUsers: User[] = [
     lastName: 'Johnson',
     role: 'mentor',
     avatarUrl: '/avatars/mentor2.jpg',
-    createdAt: new Date('2024-01-15'),
+    createdAt: new Date('2025--31'),
   },
   {
     id: '3',
@@ -41,7 +41,7 @@ export const mockUsers: User[] = [
     lastName: 'Chen',
     role: 'intern',
     avatarUrl: '/avatars/intern1.jpg',
-    createdAt: new Date('2024-06-01'),
+    createdAt: new Date('2025-10-31'),
   },
   {
     id: '4',
@@ -50,7 +50,7 @@ export const mockUsers: User[] = [
     lastName: 'Davis',
     role: 'intern',
     avatarUrl: '/avatars/intern2.jpg',
-    createdAt: new Date('2024-06-01'),
+    createdAt: new Date('2025-10-31'),
   },
   {
     id: '5',
@@ -58,15 +58,15 @@ export const mockUsers: User[] = [
     firstName: 'Alex',
     lastName: 'Brown',
     role: 'intern',
-    createdAt: new Date('2024-06-01'),
+    createdAt: new Date('2025-10-31'),
   },
 ];
 
 // Mock Relationships
 export const mockRelationships: MentorInternRelationship[] = [
-  { id: '1', mentorId: '1', internId: '3', createdAt: new Date('2024-06-01') },
-  { id: '2', mentorId: '1', internId: '4', createdAt: new Date('2024-06-01') },
-  { id: '3', mentorId: '2', internId: '5', createdAt: new Date('2024-06-01') },
+  { id: '1', mentorId: '1', internId: '3', createdAt: new Date('2025-10-31') },
+  { id: '2', mentorId: '1', internId: '4', createdAt: new Date('2025-10-31') },
+  { id: '3', mentorId: '2', internId: '5', createdAt: new Date('2025-10-31') },
 ];
 
 // Mock Tasks
@@ -79,10 +79,10 @@ export const mockTasks: Task[] = [
     internId: '3',
     status: 'in_progress',
     priority: 'high',
-    deadline: new Date('2024-02-20'),
-    createdAt: new Date('2024-02-10'),
-    updatedAt: new Date('2024-02-15'),
-    assignedAt: new Date('2024-02-10'),
+    deadline: new Date('2025-11-1'),
+    createdAt: new Date('2025-11-1'),
+    updatedAt: new Date('2025-11-1'),
+    assignedAt: new Date('2025-11-1'),
   },
   {
     id: '2',
@@ -92,10 +92,10 @@ export const mockTasks: Task[] = [
     internId: '4',
     status: 'completed',
     priority: 'medium',
-    deadline: new Date('2024-02-18'),
-    createdAt: new Date('2024-02-08'),
-    updatedAt: new Date('2024-02-16'),
-    assignedAt: new Date('2024-02-08'),
+    deadline: new Date('2025-11-1'),
+    createdAt: new Date('2025-11-1'),
+    updatedAt: new Date('2025-11-1'),
+    assignedAt: new Date('2025-11-1'),
   },
   {
     id: '3',
@@ -105,10 +105,10 @@ export const mockTasks: Task[] = [
     internId: '5',
     status: 'pending',
     priority: 'high',
-    deadline: new Date('2024-02-25'),
-    createdAt: new Date('2024-02-12'),
-    updatedAt: new Date('2024-02-12'),
-    assignedAt: new Date('2024-02-12'),
+    deadline: new Date('2025-11-1'),
+    createdAt: new Date('2025-11-1'),
+    updatedAt: new Date('2025-11-1'),
+    assignedAt: new Date('2025-11-1'),
   },
   {
     id: '4',
@@ -118,10 +118,10 @@ export const mockTasks: Task[] = [
     internId: '3',
     status: 'blocked',
     priority: 'low',
-    deadline: new Date('2024-03-01'),
-    createdAt: new Date('2024-02-14'),
-    updatedAt: new Date('2024-02-17'),
-    assignedAt: new Date('2024-02-14'),
+    deadline: new Date('2025-11-1'),
+    createdAt: new Date('2025-11-1'),
+    updatedAt: new Date('2025-11-1'),
+    assignedAt: new Date('2025-11-1'),
   },
 ];
 
@@ -133,7 +133,7 @@ export const mockTaskUpdates: TaskUpdate[] = [
     updateType: 'progress_update',
     content: 'Completed initial research phase. Found 15 relevant cases from the past year. Currently analyzing patterns and preparing summary.',
     createdById: '3',
-    createdAt: new Date('2024-02-15'),
+    createdAt: new Date('2025-11-1'),
     readStatus: true,
   },
   {
@@ -143,7 +143,7 @@ export const mockTaskUpdates: TaskUpdate[] = [
     content: 'Submitted draft report for review. Please find the attached document with detailed case analysis.',
     attachmentUrl: '/documents/ip-research-draft.pdf',
     createdById: '3',
-    createdAt: new Date('2024-02-16'),
+    createdAt: new Date('2025-11-1'),
     readStatus: false,
   },
   {
@@ -152,7 +152,7 @@ export const mockTaskUpdates: TaskUpdate[] = [
     updateType: 'submission',
     content: 'Completed contract review. Flagged 3 agreements that need legal team attention.',
     createdById: '4',
-    createdAt: new Date('2024-02-16'),
+    createdAt: new Date('2025-11-1'),
     readStatus: true,
   },
 ];
@@ -166,7 +166,7 @@ export const mockFeedback: Feedback[] = [
     content: 'Excellent work on the contract review! Your attention to detail on the liability clauses was particularly impressive. The client appreciated your thorough analysis.',
     rating: 5,
     givenById: '1',
-    createdAt: new Date('2024-02-16'),
+    createdAt: new Date('2025-11-1'),
     status: 'approved',
   },
 ];
